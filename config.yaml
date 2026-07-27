@@ -1,0 +1,13 @@
+# Indeed Auto-Apply Bot Configuration
+# Edit these fields to customize your job search and application process
+
+
+search:
+  base_url: "https://in.indeed.com/jobs?q=software+engineer&l=India"
+
+  start: 0
+  end: 50
+
+camoufox:
+  user_data_dir: "user_data_dir"
+  language: "in"
