@@ -125,8 +125,3 @@ Scrapes job details, customizes your resume, generates the PDF, and automaticall
 * `config.yaml`: Configuration settings for search parameters and subdomains.
 * `profile.json`: Structured source details of your work history.
 * `requirements.txt`: Python package requirements list.
-
----
-
-## ⚠️ Disclaimer
-This tool is for educational purposes only. Automated scraping and application submission may violate Indeed's Terms of Service. Use this bot responsibly, set reasonable delays, and monitor applications to avoid account restriction.
