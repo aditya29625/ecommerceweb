@@ -1,0 +1,7 @@
+camoufox
+playwright
+fpdf2
+google-generativeai
+python-dotenv
+pypdf
+pyyaml

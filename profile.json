@@ -1,0 +1,117 @@
+{
+  "personal_info": {
+    "full_name": "Aditya Dhanraj Singh",
+    "email": "dhanrajsinghaditya@gmail.com",
+    "phone": "+91-9452998834",
+    "location": "Jalandhar (144411)",
+    "linkedin": "https://www.linkedin.com/in/aditya-dhanraj-singh-948433292/",
+    "portfolio": "https://github.com/aditya29625"
+  },
+  "education": [
+    {
+      "degree": "B.Tech CSE (CGPA: 8.6)",
+      "institution": "Lovely Professional University",
+      "location": "Jalandhar, Punjab",
+      "date": "2022 \u2013 2026"
+    },
+    {
+      "degree": "Intermediate (90%)",
+      "institution": "Sunbeam English School",
+      "location": "Varanasi, Uttar Pradesh",
+      "date": "2021 \u2013 2022"
+    },
+    {
+      "degree": "Matriculation (89%)",
+      "institution": "St. Mary's School",
+      "location": "Varanasi, Uttar Pradesh",
+      "date": "2019 \u2013 2020"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Fullstack Developer",
+      "company": "Hackveda solution",
+      "location": "Delhi, India",
+      "date": "08/2025 \u2013 Present",
+      "description": [
+        "Developed scalable web applications using JavaScript, Node.js, and REST APIs for efficient client-server communication",
+        "Designed and optimized backend services, improving application performance and response time",
+        "Worked with databases (MongoDB, SQL) to manage structured and unstructured data",
+        "Collaborated with cross-functional teams to deliver maintainable and production-ready feature"
+      ]
+    },
+    {
+      "title": "AI/Ml fullstack developer Intern",
+      "company": "Clerisy solution",
+      "location": "Mohali, Punjab",
+      "date": "01/2025 \u2013 08/2025",
+      "description": [
+        "Worked on model testing, evaluation, and deployment workflows for real-world applications",
+        "Improved model performance through data preprocessing and optimization techniques",
+        "Applied basic NLP techniques to enhance prediction accuracy in applications"
+      ]
+    },
+    {
+      "title": "AI/ML Full Stack Developer Intern",
+      "company": "Outlier.ai",
+      "location": "Remote",
+      "date": "07/2024 \u2013 12/2024",
+      "description": [
+        "Evaluated AI model outputs for correctness, consistency, and performance",
+        "Identified errors and improved output quality through structured feedback mechanisms"
+      ]
+    }
+  ],
+  "skills": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "C",
+    "C++",
+    "Angular",
+    "React.js",
+    "HTML",
+    "CSS",
+    "Tailwind",
+    "Bootstrap",
+    "Node.js",
+    "Express.js",
+    "Flask",
+    "Laravel",
+    "REST APIs",
+    "Authentication (JWT/OAuth)",
+    "MongoDB",
+    "Firebase",
+    "SQL",
+    "NoSQL",
+    "OpenAI API",
+    "LangChain",
+    "Pinecone",
+    "Gemini",
+    "NLP",
+    "LLM evaluation",
+    "Yolo models",
+    "TensorFlow",
+    "pytorch",
+    "Git",
+    "Postman",
+    "Linux",
+    "Docker",
+    "Prisma ORM",
+    "CI/CD basics"
+  ],
+  "projects": [
+    {
+      "name": "Store intelligence management",
+      "description": "Built a computer vision system using YOLOv8 + DeepSORT to detect, track customers, and associate their interactions with products for estimating product-wise customer count. Designed logic using OpenCV-based zone mapping and tracking IDs to analyze engagement patterns. Developed FastAPI APIs to serve real-time analytics."
+    },
+    {
+      "name": "Nexus - AI-Powered Streaming Hub",
+      "description": "Developed full-stack application using React.js, Node.js, and MongoDB. Implemented API integration and dynamic content rendering."
+    },
+    {
+      "name": "Vidcraft \u2013 Video Automation App",
+      "description": "Built an AI-powered content automation platform to generate video scripts, thumbnails, and assets using Python-based pipelines. Designed a scalable SaaS architecture (React, Node.js, MongoDB) with modular APIs and responsive UI following Agile (Scrum) practices."
+    }
+  ]
+}
